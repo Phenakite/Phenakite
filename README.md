@@ -1,4 +1,12 @@
-## Hi there 👋
+# Hi there 👋
+
+## About me
+
+- student
+- Japanese
+- AI vibe coder <- not slopper
+
+# ＿人人人人人人人人人人人人人人人人人人人＿<br>＞I am doing my best not to become AI slop. ＜<br>￣Y^Y^Y^Y^Y^Y^Y^Y^Y^Y^Y^Y^Y^Y^Y^Y^Y^Y^Y￣
 
 <!--
 **Phenakite/Phenakite** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
